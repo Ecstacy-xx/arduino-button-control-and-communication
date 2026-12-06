@@ -149,6 +149,6 @@ The simulations provide practical experience in circuit connections, Arduino pro
 
 ## Author
 
-**Name:** [Your Name]  
+**Name:** SHEKARI ELMA HAUWA  
 **Department:** Mechatronics Engineering  
-**Institution:** [Your Institution]
+**Institution:** AIRFORCE INSTITUTE OF TECHNOLOGY
